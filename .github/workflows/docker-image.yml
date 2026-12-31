@@ -12,6 +12,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    if: github.repository == 'huangxd-/danmu_api'   # fork 里跳过 Docker Hub 推送（无 secrets）
 
     steps:
       # 检出代码
