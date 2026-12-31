@@ -71,6 +71,6 @@ jobs:
             --repo "${{ github.repository }}" \
             --title "danmu_api.js ${VERSION}" \
             --notes "Auto-built from upstream main (danmu_api single file)" \
-            --latest 2>/dev/null || echo "release maybe exists, skip"
+            --latest
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
